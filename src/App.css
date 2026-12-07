@@ -145,6 +145,7 @@ h3 + p {
     }
 
     nav {
+        flex: 0 0 23rem;
         padding-bottom: 0;
         border-right: black solid 4px;
         border-bottom: 0;
